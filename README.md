@@ -4,7 +4,7 @@ A private, paste-only assistant for one person's job search. You keep approved c
 job posting, review its requirements, confirm which of your statements supports each one, assemble an
 evidence-linked application packet, approve and copy it, and record your own application progress.
 
-**Status: local Full-mode validation in progress (2026-10-26).** Pinned install, real-library typecheck,
+**Status: local Full-mode validation in progress (2026-10-26; tests rerun 2026-11-28: 61 passed across 10 files).** Pinned install, real-library typecheck,
 49 unit tests, production build, the frozen synthetic pilot, migration on disposable PostgreSQL, and
 the SQL authority script have passed. The approval edge function passes Deno typecheck. Independent
 browser/handler/transaction acceptance is pending. Hosted auth and deployment have not been exercised.
